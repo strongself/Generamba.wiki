@@ -42,8 +42,8 @@ cartfile_path: Cartfile
 ### Templates
 templates:
 - {name: rviper_controller}
-- {name: local_template_name, path: absolute/file/path}
-- {name: remote_template_name, git: https://github.com/igrekde/remote_template}
+- {name: local_template_name, local: 'absolute/file/path'}
+- {name: remote_template_name, git: 'https://github.com/igrekde/remote_template'}
 ```
 
 ### Структура
