@@ -79,5 +79,5 @@ templates:
 
 - `templates:` - ключ, который содержит перечисление всех шаблонов, используемых в данном проекте.
   - `name: rviper_controller` - название шаблона (если не указано больше ни одного параметра, будет осуществлен поиск шаблона с таким названием в [каталоге](https://github.com/rambler-ios/generamba-catalog)).
-  - `git: https://github.com/igrekde/remote_template` - путь до git-репозитория с шаблоном.
-  - `path: absolute/file/path` - полный путь до локальной директории с шаблоном.
+  - `git: 'https://github.com/igrekde/remote_template'` - путь до git-репозитория с шаблоном (обязательно экранируется кавычками).
+  - `local: 'absolute/file/path'` - полный путь до локальной директории с шаблоном.
