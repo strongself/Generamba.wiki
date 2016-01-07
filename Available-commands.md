@@ -1,6 +1,15 @@
 ## Generamba Commands
 
+**In this section:**
+
+- [General Commands](#general-commands)
+  - [generamba setup](#basic-generamba-configuration)
+  - [generamba gen](#module-generation)
+
+
 ### General Commands
+
+#### Basic Generamba Configuration
 
 ##### Command:
 
@@ -11,6 +20,8 @@
 Run this command to configure current project to use Generamba. It will ask you series of questions and generate `Rambafile` as an output. All of your answers can be changed afterwards by manually modifying this file.
 
 ---
+
+#### Module generation
 
 ##### Command:
 
@@ -81,6 +92,8 @@ Note that you should run it in the same directory where `Rambafile` is located.
 
 ### Template Commands
 
+#### Template creation
+
 ##### Command:
 
 `generamba template create [TEMPLATE_NAME]`
@@ -101,6 +114,8 @@ This command is project-independent, so you can run it in any directory you want
 
 ---
 
+#### Template installation
+
 ##### Command:
 
 `generamba template install`
@@ -113,6 +128,8 @@ If you use this command more than one time, the previous content of the `/Templa
 
 ---
 
+#### Exploring templates catalog
+
 ##### Command:
 
 `generamba template list`
@@ -122,6 +139,8 @@ If you use this command more than one time, the previous content of the `/Templa
 Prints out the list of all templates available in the shared Generamba GitHub catalog.
 
 ---
+
+#### Searching templates
 
 ##### Command:
 
