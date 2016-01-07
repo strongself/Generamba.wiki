@@ -3,13 +3,17 @@
 **In this section:**
 
 - [General Commands](#general-commands)
-  - [generamba setup](#basic-generamba-configuration)
-  - [generamba gen](#module-generation)
-
+  - [`generamba setup`](#basic-generamba-configuration)
+  - [`generamba gen [MODULE_NAME] [TEMPLATE_NAME]`](#module-generation)
+- [Template Commands](#template-commands)
+  - [`generamba template create [TEMPLATE_NAME]`](#template-creation)
+  - [`generamba template install`](#template-installation)
+  - [`generamba template list`](#exploring-templates-catalog)
+  - [`generamba template search [SEARCH_STRING]`](#searching-templates)
 
 ### General Commands
 
-#### Basic Generamba Configuration
+#### Basic Generamba configuration
 
 ##### Command:
 
