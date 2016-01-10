@@ -40,6 +40,9 @@ podfile_path: Podfile
 cartfile_path: Cartfile
 
 ### Templates
+catalogs:
+- 'https://github.com/rambler-ios/generamba-catalog'
+- 'https://github.com/igrekde/my-own-catalog'
 templates:
 - {name: rviper_controller}
 - {name: local_template_name, local: 'absolute/file/path'}
@@ -80,7 +83,9 @@ templates:
   *these settings don't affect anything at the moment, they persist due to upcoming features*
 
 ##### Templates Settings
-
+- `catalogs:` - custom template catalogs are listed under this key
+  - `https://github.com/rambler-ios/generamba-catalog` - a catalog repository url (necessarily escaped with single quotes).
+  - `https://github.com/igrekde/my-own-catalog`
 - `templates:` - templates used in a current project are listed under this key.
   - `name: rviper_controller` - a template name (if nothing else is specified, Generamba will search for the template with this name in a [shared catalog](https://github.com/rambler-ios/generamba-catalog)).
   - `git: 'https://github.com/igrekde/remote_template'` - a url to remote Git repository (necessarily escaped with single quotes).
