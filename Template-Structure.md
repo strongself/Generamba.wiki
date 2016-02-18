@@ -57,6 +57,68 @@ After [installation](https://github.com/rambler-ios/Generamba/wiki/Available-com
 - `module_info.project_name` - current project name (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure)).
 - `module_info.file_name` - a name of the current file.
 
+### Snippets
+
+##### General Snippet Information
+
+A Generamba template support [snippets](https://docs.shopify.com/themes/liquid/tags/theme-tags#include). Snippet it is `liquid` file with duplicated parts of views. Snippets located in `snippets` directory, which located in root directory of template.
+
+- MyTemplate
+	- Code
+		- viewcontroller.h.liquid
+	- Tests
+		- view_tests.m.liquid
+	- snippets
+		- header.liquid
+
+##### Example
+
+We have
+ 
+**viewcontroller.h.liquid**
+
+```
+//
+//  {{ prefix }}{{ module_info.name }}{{ module_info.file_name }}
+//  {{ module_info.project_name }}
+//
+//  Created by {{ developer.name }} on {{ date }}.
+//  Copyright {{ year }} {{ developer.company }}. All rights reserved.
+//
+
+#import <UIKit/UIKit.h>
+
+@interface {{ prefix }}{{ module_info.name }}ViewController : UIViewController
+
+@end
+```
+
+Using snippets, we can rewrite it like this
+
+**header.liquid**
+
+```
+//
+//  {{ prefix }}{{ module_info.name }}{{ module_info.file_name }}
+//  {{ module_info.project_name }}
+//
+//  Created by {{ developer.name }} on {{ date }}.
+//  Copyright {{ year }} {{ developer.company }}. All rights reserved.
+//
+```
+
+**viewcontroller.h.liquid**
+
+```
+{% include 'header' %}
+
+#import <UIKit/UIKit.h>
+
+@interface {{ prefix }}{{ module_info.name }}ViewController : UIViewController
+
+@end
+```
+
 ### Creating Templates
 
 To create a new template from scratch you can use [`generamba template create`](https://github.com/rambler-ios/Generamba/wiki/Available-Commands#template-creation) command.
