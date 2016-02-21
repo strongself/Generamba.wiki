@@ -61,7 +61,7 @@ After [installation](https://github.com/rambler-ios/Generamba/wiki/Available-com
 
 ##### General Snippet Information
 
-A Generamba template support [snippets](https://docs.shopify.com/themes/liquid/tags/theme-tags#include). Snippet it is `liquid` file with duplicated parts of views. Snippets located in `snippets` directory, which located in root directory of template.
+Generamba templates support [snippets](https://docs.shopify.com/themes/liquid/tags/theme-tags#include). Snippet is a `liquid` file which contains duplicated parts of other files. Snippets are located in a `snippets` subdirectory in the root directory of a template.
 
 - MyTemplate
 	- Code
