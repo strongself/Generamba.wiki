@@ -89,4 +89,5 @@ templates:
 - `templates:` - templates used in a current project are listed under this key.
   - `name: rviper_controller` - a template name (if nothing else is specified, Generamba will search for the template with this name in a [shared catalog](https://github.com/rambler-ios/generamba-catalog)).
   - `git: 'https://github.com/igrekde/remote_template'` - a url to remote Git repository (necessarily escaped with single quotes).
+  - `branch: 'develop'` - a branch to remote Git repository (necessarily escaped with single quotes).
   - `local: 'absolute/file/path'` - an absolute path to a local template directory.
