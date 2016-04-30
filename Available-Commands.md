@@ -51,6 +51,11 @@ Note that you should run it in the same directory where `Rambafile` is located.
   
   **Note:** 
   If no description is provided, the default one will be used: `YOUR_MODULE_NAME module`
+
+- `--author` - Provides an author name for generated module. This text will be pasted in place of `{{ developer.name }}` variable of the selected template.
+  
+  **Example:** 
+  `generamba gen AuthModule viper_template --author 'Egor Tolstoy'`
   
 - `--module_targets` - Specifies a number of project targets for adding new files.
 
