@@ -53,7 +53,8 @@ templates:
 
 ##### Project Headers Settings
 
-- `company: Rambler&Co` - this value is used to generate new file headers.
+- `company: Rambler&Co` - this value is used as a company name to generate new file headers.
+- `author: Egor Tolstoy` - this value is used as an author name to generate new file headers. *Optional*.
 
 ##### Xcode Settings
 
