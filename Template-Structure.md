@@ -56,6 +56,8 @@ After [installation](https://github.com/rambler-ios/Generamba/wiki/Available-com
 - `module_info.description` - a description of the generating module (a parameter for `generamba gen` command).
 - `module_info.project_name` - current project name (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure)).
 - `module_info.file_name` - a name of the current file.
+- `module_info.project_targets` - an array of project targets (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure).
+- `module_info.test_targets` - an array of test targets (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure).
 
 ### Snippets
 
