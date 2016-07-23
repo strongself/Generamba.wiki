@@ -5,6 +5,7 @@
 - [General Commands](#general-commands)
   - [`generamba setup`](#basic-generamba-configuration)
   - [`generamba gen [MODULE_NAME] [TEMPLATE_NAME]`](#module-generation)
+  - [`generamba version`](#version-information)
 - [Template Commands](#template-commands)
   - [`generamba template create [TEMPLATE_NAME]`](#template-creation)
   - [`generamba template install`](#template-installation)
@@ -97,6 +98,18 @@ Note that you should run it in the same directory where `Rambafile` is located.
   **Example:** 
   `generamba gen AppDelegate app_delegate_template --test_path 'Facebook/Tests'`
   
+---
+
+#### Version information
+
+##### Command:
+
+`generamba version`
+
+##### Description:
+
+Run this command to get an information about current Generamba release. It will show you the current version, release date and a link to release notes.
+
 ---
 
 ### Template Commands
