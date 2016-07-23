@@ -97,6 +97,11 @@ Note that you should run it in the same directory where `Rambafile` is located.
 
   **Example:** 
   `generamba gen AppDelegate app_delegate_template --test_path 'Facebook/Tests'`
+
+- `--custom_parameters` - A hash with custom parameters that will be used in place of `{{ module_info.custom_parameters.key }}` directives in a template.
+
+  **Example:**
+  `generamba gen AppDelegate app_delegate_template --custom_parameters key1:value1 key2:value2`
   
 ---
 
