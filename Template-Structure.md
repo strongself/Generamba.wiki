@@ -58,6 +58,7 @@ After [installation](https://github.com/rambler-ios/Generamba/wiki/Available-com
 - `module_info.file_name` - a name of the current file.
 - `module_info.project_targets` - an array of project targets (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure).
 - `module_info.test_targets` - an array of test targets (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure).
+- `module_info.custom_parameters` - a hash with custom parameters passed using `--custom_parameters` option with a `generamba gen` command. You can reference them like `{{ module_info.custom_parameters.key1 }}`.
 
 ### Snippets
 
