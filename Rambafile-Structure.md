@@ -12,6 +12,7 @@ company: Rambler&Co
 
 ### Xcode project settings
 project_name: GenerambaSandbox
+product_module_name: GenerambaSandbox
 prefix: RDS
 xcodeproj_path: GenerambaSandbox.xcodeproj
 
