@@ -58,7 +58,7 @@ Note that you should run it in the same directory where `Rambafile` is located.
   **Example:** 
   `generamba gen AuthModule viper_template --author 'Egor Tolstoy'`
   
-- `--module_targets` - Specifies a number of project targets for adding new files.
+- `--project_targets` - Specifies a number of project targets for adding new files.
 
   **Example:**
   `generamba gen FeedModule viper_template --module_targets 'News,NewsTests,NewsUITests'`
