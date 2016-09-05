@@ -4,6 +4,8 @@
 
 You can generate a pre-filled Rambafile using `generamba setup` command.
 
+Only `company`, `project_name`, `xcodeproj_path` and `templates` fields are mandatory. If you specify one of the fields from [Module Generation Settings](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure#module-generation-settings) section, then all the fields in this section are mandatory. The same applies to [Tests Generation Settings](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure#tests-generation-settings) section.
+
 ### Rambafile Example
 
 ```yml
@@ -94,5 +96,3 @@ templates:
   - `git: 'https://github.com/igrekde/remote_template'` - a url to remote Git repository (necessarily escaped with single quotes).
   - `branch: 'develop'` - a branch to remote Git repository (necessarily escaped with single quotes).
   - `local: 'absolute/file/path'` - an absolute path to a local template directory.
-
-Only `company`, `project_name`, `xcodeproj_path` and `templates` fields are mandatory. If you specify one of the fields from [Module Generation Settings](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure#module-generation-settings) section, then all the fields in this section are mandatory. The same applies [Tests Generation Settings](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure#tests-generation-settings) section.
