@@ -41,6 +41,8 @@ After [installation](https://github.com/rambler-ios/Generamba/wiki/Available-com
 
 - `dependencies:` - a list of dependencies, used in the generated code (if there are any). This information don't affect anything directly at the moment, and persist due to upcoming features. Besides it, it's more convinient for the end users to see the list of the template dependencies declared in one certain place.
 
+If you want to Generamba generate empty folder you must add in `rambaspec` dir path like: `{name: MyDir/MySubdir}`
+
 ### Template Variables
 
 ##### General Variables
@@ -48,6 +50,7 @@ After [installation](https://github.com/rambler-ios/Generamba/wiki/Available-com
 - `prefix` - a project prefix (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure)).
 - `year` - current year (determined automatically).
 - `date` - current date in a static format: *dd/MM/yyyy* (determined automatically).
+- `custom_parameters` - a hash with custom parameters passed using `--custom_parameters` option with a `generamba gen` command. You can reference them like `{{ custom_parameters.key1 }}`.
 
 ##### Developer Information
 
@@ -59,10 +62,10 @@ After [installation](https://github.com/rambler-ios/Generamba/wiki/Available-com
 - `module_info.name` - a name of the generating module (a parameter for `generamba gen` command).
 - `module_info.description` - a description of the generating module (a parameter for `generamba gen` command).
 - `module_info.project_name` - current project name (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure)).
+- `module_info.product_module_name` - it should be used in swift tests templates (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure)).
 - `module_info.file_name` - a name of the current file.
 - `module_info.project_targets` - an array of project targets (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure).
 - `module_info.test_targets` - an array of test targets (specified in a [Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure).
-- `module_info.custom_parameters` - a hash with custom parameters passed using `--custom_parameters` option with a `generamba gen` command. You can reference them like `{{ custom_parameters.key1 }}`.
 
 ### Snippets
 
