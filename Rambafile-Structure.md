@@ -60,6 +60,7 @@ templates:
 ##### Xcode Settings
 
 - `project_name: GenerambaSandbox` - the project name, can be determined automatically during Rambafile setup.
+- `product_module_name: GenerambaSandbox` - the product module name, can be used in swift tests templates.
 - `prefix: RDS` - prefix appended to all of the generated files.
 - `xcodeproj_path: GenerambaSandbox.xcodeproj` - a relative filepath to a *xcodeproj*-file.
 
@@ -93,3 +94,5 @@ templates:
   - `git: 'https://github.com/igrekde/remote_template'` - a url to remote Git repository (necessarily escaped with single quotes).
   - `branch: 'develop'` - a branch to remote Git repository (necessarily escaped with single quotes).
   - `local: 'absolute/file/path'` - an absolute path to a local template directory.
+
+Only `company`, `project_name`, `xcodeproj_path` and `templates` fields are mandatory. If you specify one of the fields from [Module Generation Settings](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure#module-generation-settings) section, then all the fields in this section are mandatory. The same applies [Tests Generation Settings](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure#tests-generation-settings) section.
