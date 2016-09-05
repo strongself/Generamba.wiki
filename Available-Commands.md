@@ -63,12 +63,12 @@ Note that you should run it in the same directory where `Rambafile` is located.
   **Example:**
   `generamba gen FeedModule viper_template --module_targets 'News,NewsTests,NewsUITests'`
   
-- `--module_file_path` - A relative path to the folder, where new module will be generated. Don't include your module subfolder in the path - it's created by default.
+- `--project_file_path` - A relative path to the folder, where new module will be generated. Don't include your module subfolder in the path - it's created by default.
 
   **Example:** 
   `generamba gen UserService service_template --module_file_path '/Facebook/Code/Services'`
   
-- `--module_group_path` - An absolute path in Xcode groups hierarchy to the group, where new module will be generated. Don't include your module subgroup in the path - it's created by default.
+- `--project_group_path` - An absolute path in Xcode groups hierarchy to the group, where new module will be generated. Don't include your module subgroup in the path - it's created by default.
 
   **Example:** 
   `generamba gen UserService service_template --module_group_path 'Facebook/Services'`
