@@ -69,7 +69,7 @@ templates:
 ##### Module Generation Settings
 
 - `project_target: GenerambaSandbox` - all generated code files will be included in this target.
-- `project_targets: GenerambaSandbox,GenerambaSandboxTests` - all generated code files will be included in these targets.
+- `project_targets: [GenerambaSandbox, GenerambaSandboxTests]` - all generated code files will be included in these targets.
 - `project_file_path: GenerambaSandbox/Classes/Modules` - a default filepath for generated code files.
 - `project_group_path: GenerambaSandbox/Classes/Modules` - a default Xcode group path for generated code files.
 
