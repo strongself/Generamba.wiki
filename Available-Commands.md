@@ -61,7 +61,7 @@ Note that you should run it in the same directory where `Rambafile` is located.
 - `--project_targets` - Specifies a number of project targets for adding new files.
 
   **Example:**
-  `generamba gen FeedModule viper_template --module_targets 'News,NewsTests,NewsUITests'`
+  `generamba gen FeedModule viper_template --project_targets 'News,NewsTests,NewsUITests'`
   
 - `--project_file_path` - A relative path to the folder, where new module will be generated. Don't include your module subfolder in the path - it's created by default.
 
