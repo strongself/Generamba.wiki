@@ -1,3 +1,3 @@
-- [Command list](https://github.com/rambler-ios/Generamba/wiki/Available-Commands)
-- [Understanding the Rambafile](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure)
-- [Understanding templates](https://github.com/rambler-ios/Generamba/wiki/Template-Structure)
+- [Command list](https://github.com/rambler-digital-solutions/Generamba/wiki/Available-Commands)
+- [Understanding the Rambafile](https://github.com/rambler-digital-solutions/Generamba/wiki/Rambafile-Structure)
+- [Understanding templates](https://github.com/rambler-digital-solutions/Generamba/wiki/Template-Structure)
