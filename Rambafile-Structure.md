@@ -4,7 +4,7 @@
 
 You can generate a pre-filled Rambafile using `generamba setup` command.
 
-Only `company`, `project_name`, `xcodeproj_path` and `templates` fields are mandatory. If you specify one of the fields from [Module Generation Settings](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure#module-generation-settings) section, then all the fields in this section are mandatory. The same applies to [Tests Generation Settings](https://github.com/rambler-ios/Generamba/wiki/Rambafile-Structure#tests-generation-settings) section.
+Only `company`, `project_name`, `xcodeproj_path` and `templates` fields are mandatory. If you specify one of the fields from [Module Generation Settings](https://github.com/rambler-digital-solutions/Generamba/wiki/Rambafile-Structure#module-generation-settings) section, then all the fields in this section are mandatory. The same applies to [Tests Generation Settings](https://github.com/rambler-digital-solutions/Generamba/wiki/Rambafile-Structure#tests-generation-settings) section.
 
 ### Rambafile Example
 
@@ -44,7 +44,7 @@ cartfile_path: Cartfile
 
 ### Templates
 catalogs:
-- 'https://github.com/rambler-ios/generamba-catalog'
+- 'https://github.com/rambler-digital-solutions/generamba-catalog'
 - 'https://github.com/igrekde/my-own-catalog'
 templates:
 - {name: rviper_controller}
@@ -89,10 +89,10 @@ templates:
 
 ##### Templates Settings
 - `catalogs:` - custom template catalogs are listed under this key
-  - `https://github.com/rambler-ios/generamba-catalog` - a catalog repository url (necessarily escaped with single quotes).
+  - `https://github.com/rambler-digital-solutions/generamba-catalog` - a catalog repository url (necessarily escaped with single quotes).
   - `https://github.com/igrekde/my-own-catalog`
 - `templates:` - templates used in a current project are listed under this key.
-  - `name: rviper_controller` - a template name (if nothing else is specified, Generamba will search for the template with this name in a [shared catalog](https://github.com/rambler-ios/generamba-catalog)).
+  - `name: rviper_controller` - a template name (if nothing else is specified, Generamba will search for the template with this name in a [shared catalog](https://github.com/rambler-digital-solutions/generamba-catalog)).
   - `git: 'https://github.com/igrekde/remote_template'` - a url to remote Git repository (necessarily escaped with single quotes).
   - `branch: 'develop'` - a branch to remote Git repository (necessarily escaped with single quotes).
   - `local: 'absolute/file/path'` - an absolute path to a local template directory.
