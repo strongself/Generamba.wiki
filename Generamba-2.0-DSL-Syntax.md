@@ -41,16 +41,26 @@ ramba viper_module do |options|
 end
 
 desc "Creates a new Xcode project"
-ramba create_project do
+ramba create_project do |options|
   sh("liftoff") # Calling a shell script which invokes a 'liftoff' utility
   add_pods(["Typhoon", "MagicalRecord"]) # A custom action which installs new packages
 
-  gen app_delegate do
+  gen app_delegate do |options|
     options[:template_name] = 'AppDelegate'
   end
 
-  gen core_data_stack do
+  gen core_data_stack do |options|
     options[:template_name] = 'core_data_stack_template'
   end
+end
+
+# It's called after each 'ramba' execution
+after_all do |options|
+  # Some logic here
+end
+
+# It's called in case of an error in any 'ramba'
+error do |options|
+  # Some error handling logic here
 end
 ```
