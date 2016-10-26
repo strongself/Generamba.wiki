@@ -17,7 +17,7 @@ end
 
 # This is called by `generamba viper_module`
 desc "Creates a simple VIPER module"
-ramba viper_module do |options|
+ramba :viper_module do |options|
  gen :template_name do |options|
   option[:some_option] = '123'
   any_custom_action(parameter1)
@@ -41,7 +41,7 @@ ramba viper_module do |options|
 end
 
 desc "Creates a new Xcode project"
-ramba create_project do |options|
+ramba :create_project do |options|
   sh("liftoff") # Calling a shell script which invokes a 'liftoff' utility
   add_pods(["Typhoon", "MagicalRecord"]) # A custom action which installs new packages
 
