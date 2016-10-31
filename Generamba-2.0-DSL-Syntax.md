@@ -20,19 +20,19 @@ desc "Creates a simple VIPER module"
 ramba :viper_module do |options|
   # That's a pre-generation hook. 'plugin_validate_name' - is a custom plugin which includes an environment validation logic.
   # A common example - verifying packages versions.
- validate :plugin_validate_name do |options|
-   option[:some_option] = '456'
-   any_custom_action()
- end
+  validate :plugin_validate_name do |options|
+    option[:some_option] = '456'
+    any_custom_action()
+  end
 
- gen :template_name do |options|
-  option[:some_option] = '123'
-  any_custom_action(parameter1)
- end
+  gen :template_name do |options|
+    option[:some_option] = '123'
+    any_custom_action(parameter1)
+  end
 
   # That's a post-generation hook. 'file_system' is a plugin capable of saving generated content, whih is passed automatically, in the filesystem.
   save :file_system do |options|
-   option[:some_option] = '789'
+    option[:some_option] = '789'
   end
 
   # Another one hook of type 'save'. It's a clean way of using it without defining any custom block.
