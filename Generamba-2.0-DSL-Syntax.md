@@ -73,3 +73,7 @@ end
 `ramba viper_module`
 
 ![](http://i.imgur.com/yxjTxHZ.png)
+
+`ramba create_project`
+
+![](http://i.imgur.com/e1zz30K.png)
