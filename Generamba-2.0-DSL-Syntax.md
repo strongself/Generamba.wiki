@@ -52,6 +52,9 @@ ramba :create_project do |options|
   gen :core_data_stack do |options|
     options[:template_name] = 'core_data_stack_template'
   end
+
+  save :file_system
+  save :xcode_proj
 end
 
 # It's called after each 'ramba' execution
