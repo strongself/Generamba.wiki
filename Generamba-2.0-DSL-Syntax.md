@@ -64,3 +64,9 @@ error do |options|
   # Some error handling logic here
 end
 ```
+
+### Some diagrams
+
+`ramba viper_module`
+
+![](http://i.imgur.com/yxjTxHZ.png)
