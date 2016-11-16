@@ -66,12 +66,12 @@ Note that you should run it in the same directory where `Rambafile` is located.
 - `--project_file_path` - A relative path to the folder, where new module will be generated. Don't include your module subfolder in the path - it's created by default.
 
   **Example:** 
-  `generamba gen UserService service_template --module_file_path '/Facebook/Code/Services'`
+  `generamba gen UserService service_template --project_file_path '/Facebook/Code/Services'`
   
 - `--project_group_path` - An absolute path in Xcode groups hierarchy to the group, where new module will be generated. Don't include your module subgroup in the path - it's created by default.
 
   **Example:** 
-  `generamba gen UserService service_template --module_group_path 'Facebook/Services'`
+  `generamba gen UserService service_template --project_group_path 'Facebook/Services'`
   
 - `--module_path` - This option just combines `--module_file_path` and `--module_group_path`. If you use the same paths both in the filesystem and Xcode, you should use this flag.
 
