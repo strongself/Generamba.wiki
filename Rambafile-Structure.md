@@ -76,7 +76,7 @@ templates:
 ##### Tests Generation Settings
 
 - `test_target: GenerambaSandboxTests` - all generated test files will be included in this target.
-- `test_targets: GenerambaSandboxTests` - all generated test files will be included in these targets.
+- `test_targets: [GenerambaSandboxTests]` - all generated test files will be included in these targets.
 - `test_file_path: GenerambaSandboxTests/Classes/Modules` - a default filepath for generated test files.
 - `test_group_path: GenerambaSandboxTests/Classes/Modules` - a default Xcode group path for generated test files.
 
