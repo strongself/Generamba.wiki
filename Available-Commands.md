@@ -73,7 +73,7 @@ Note that you should run it in the same directory where `Rambafile` is located.
   **Example:** 
   `generamba gen UserService service_template --project_group_path 'Facebook/Services'`
   
-- `--module_path` - This option just combines `--module_file_path` and `--module_group_path`. If you use the same paths both in the filesystem and Xcode, you should use this flag.
+- `--module_path` - This option just combines `--project_file_path ` and `--project_group_path `. If you use the same paths both in the filesystem and Xcode, you should use this flag.
 
   **Example:** 
   `generamba gen AppDelegate app_delegate_template --module_path 'Facebook/Code'`
